@@ -1,4 +1,4 @@
-# Android Flash Center v2.0.0
+# Android Flash Center v1.0.0
 
 Aplikasi manajemen dan flashing perangkat Android berbasis Python yang aman, modular, serta mendukung PC (Linux/Windows) dan Termux Android (termasuk Android 14+ via USB OTG).
 
@@ -15,7 +15,7 @@ Aplikasi manajemen dan flashing perangkat Android berbasis Python yang aman, mod
    - Pastikan **Python 3.8+** sudah terinstal.
    - Pastikan **ADB & Fastboot** sudah terinstal di sistem dan masuk dalam PATH.
 2. **Unduh & Ekstrak**:
-   - Unduh file `android-flash-center-v2.0.0.zip` dari halaman [GitHub Releases](https://github.com/heri23y06/android-flash-center/releases).
+   - Unduh file `android-flash-center-v1.0.0.zip` dari halaman [GitHub Releases](https://github.com/heri23y06/android-flash-center/releases).
 3. **Buka Terminal / Command Prompt** di dalam folder hasil ekstraksi.
 4. **Instal Dependensi**:
    ```bash
